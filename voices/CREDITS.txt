@@ -1,0 +1,7 @@
+Real whistle recordings used as the whistle "voice":
+
+default.ogg - "Whistling la donna a mobile" by Stanislav Kozlovskiy (User:Ctac),
+              Wikimedia Commons, CC BY-SA 4.0
+              https://commons.wikimedia.org/wiki/File:Whistling_la_donna_a_mobile.ogg
+tune2.ogg   - "Unidentified Tune" by User:El aprendelenguas, Wikimedia Commons, public domain
+              https://commons.wikimedia.org/wiki/File:Unidentified_Tune.ogg

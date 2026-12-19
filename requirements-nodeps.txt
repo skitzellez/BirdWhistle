@@ -1,0 +1,3 @@
+# Installed with --no-deps: its own list asks for an old TensorFlow that Python 3.12 can't use.
+# Bird Whistle runs it through onnxruntime instead.
+basic-pitch==0.4.0

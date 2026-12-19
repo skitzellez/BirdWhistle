@@ -1,0 +1,17 @@
+numpy==2.5.4
+scipy==1.18.1
+av==19.0.1
+torch==2.14.1
+torchaudio==2.11.0
+demucs==4.1.0
+torchcrepe==0.0.24
+soundfile==0.14.0
+sounddevice==0.5.6
+tkinterdnd2==0.6.4
+onnxruntime==1.31.0
+librosa==1.0.0
+resampy==0.4.3
+mir_eval==0.8.2
+pretty_midi==0.2.11.post0
+scikit-learn==1.9.1
+setuptools<81
